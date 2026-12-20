@@ -21,7 +21,7 @@ This repository serves as the central hub tracking the architecture, experiments
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: |
 | **01** | **SentinelGuard** | FinTech / Banking | `XGBoost` `Autoencoders` `SHAP` | 🟢 Completed | [Repo](https://github.com/Pruthvish07/SentinelGuard-Fraud-Intelligence) | [Launch App](sentinelguard-fraud.streamlit.app) |
 | **02** | **RadiaSense** | Healthcare / Radiology | `ResNet` `ViT` `Grad-CAM` | 🟢 Completed | [Repo](https://github.com/Pruthvish07/RadiaSense-Diagnostic-Imaging) | [Launch App](radiasense-imaging.streamlit.app) |
-| **03** | **DocuMind** | Enterprise / Legal | `RAG` `LangChain` `FAISS` `LLMs` | ⚪ *InProcess* | [Repo](#) | [Launch App](#) |
+| **03** | **DocuMind** | Enterprise / Legal | `RAG` `LangChain` `FAISS` `LLMs` | 🟢 Completed  | [Repo](https://github.com/Pruthvish07/DocuMind-RAG-Assistant) | [Launch App](https://documind-rag-assist.streamlit.app/) |
 | **04** | **PricePulse** | E-Commerce / Retail | `Random Forest` `XGBoost` `RL` | ⚪ *Queued* | [Repo](#) | [Launch App](#) |
 | **05** | **DemandCast** | Logistics / FMCG | `TFT` `LSTM` `SHAP` | ⚪ *Queued* | [Repo](#) | [Launch App](#) |
 
